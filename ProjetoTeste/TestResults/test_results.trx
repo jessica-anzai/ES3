@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="d4e07b80-1a6b-4fc4-ae7d-c6e75a0aa70a" name="jessi@JESSICA 2025-11-06 11:56:20" runUser="JESSICA\jessi" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2025-11-06T11:56:20.4824905-03:00" queuing="2025-11-06T11:56:20.4824913-03:00" start="2025-11-06T11:56:17.5032768-03:00" finish="2025-11-06T11:56:20.5188613-03:00" />
+  <TestSettings name="default" id="3eb0faab-ae96-4b2b-b239-887a3474c6dc">
+    <Deployment runDeploymentRoot="jessi_JESSICA_2025-11-06_11_56_20" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="10fdd7e5-d216-4760-ab6c-0813f728b7de" testId="38330f53-fca6-9d7b-81fe-7ed2e683fe56" testName="ProjetoTeste.UnitTest1.Good" computerName="JESSICA" duration="00:00:00.0283513" startTime="2025-11-06T11:56:20.1666593-03:00" endTime="2025-11-06T11:56:20.2068909-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="10fdd7e5-d216-4760-ab6c-0813f728b7de" />
+    <UnitTestResult executionId="e88c7c15-e934-44ed-a530-41c4d6a5ac9e" testId="8eddd4a2-c334-66ea-0e94-4ac884328b71" testName="ProjetoTeste.UnitTest1.Bad" computerName="JESSICA" duration="00:00:00.0088886" startTime="2025-11-06T11:56:20.2190464-03:00" endTime="2025-11-06T11:56:20.2545169-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e88c7c15-e934-44ed-a530-41c4d6a5ac9e">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Equal() Failure: Values differ&#xD;
+Expected: 5&#xD;
+Actual:   4</Message>
+          <StackTrace>   at ProjetoTeste.UnitTest1.Bad() in C:\Users\jessi\OneDrive\Área de Trabalho\ProjetoTeste\UnitTest1.cs:line 14&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="ProjetoTeste.UnitTest1.Good" storage="c:\users\jessi\onedrive\área de trabalho\projetoteste\bin\debug\net8.0\projetoteste.dll" id="38330f53-fca6-9d7b-81fe-7ed2e683fe56">
+      <Execution id="10fdd7e5-d216-4760-ab6c-0813f728b7de" />
+      <TestMethod codeBase="c:\Users\jessi\OneDrive\Área de Trabalho\ProjetoTeste\bin\Debug\net8.0\ProjetoTeste.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ProjetoTeste.UnitTest1" name="Good" />
+    </UnitTest>
+    <UnitTest name="ProjetoTeste.UnitTest1.Bad" storage="c:\users\jessi\onedrive\área de trabalho\projetoteste\bin\debug\net8.0\projetoteste.dll" id="8eddd4a2-c334-66ea-0e94-4ac884328b71">
+      <Execution id="e88c7c15-e934-44ed-a530-41c4d6a5ac9e" />
+      <TestMethod codeBase="c:\Users\jessi\OneDrive\Área de Trabalho\ProjetoTeste\bin\Debug\net8.0\ProjetoTeste.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ProjetoTeste.UnitTest1" name="Bad" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="38330f53-fca6-9d7b-81fe-7ed2e683fe56" executionId="10fdd7e5-d216-4760-ab6c-0813f728b7de" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8eddd4a2-c334-66ea-0e94-4ac884328b71" executionId="e88c7c15-e934-44ed-a530-41c4d6a5ac9e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Resultados que não estão em uma lista" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="Todos os resultados carregados" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="2" executed="2" passed="1" failed="1" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.5+1b188a7b0a (64-bit .NET 8.0.14)&#xD;
+[xUnit.net 00:00:00.51]   Discovering: ProjetoTeste&#xD;
+[xUnit.net 00:00:00.98]   Discovered:  ProjetoTeste&#xD;
+[xUnit.net 00:00:01.34]   Starting:    ProjetoTeste&#xD;
+[xUnit.net 00:00:01.53]       Assert.Equal() Failure: Values differ&#xD;
+[xUnit.net 00:00:01.53]       Expected: 5&#xD;
+[xUnit.net 00:00:01.53]       Actual:   4&#xD;
+[xUnit.net 00:00:01.53]       Stack Trace:&#xD;
+[xUnit.net 00:00:01.54]         C:\Users\jessi\OneDrive\Área de Trabalho\ProjetoTeste\UnitTest1.cs(14,0): at ProjetoTeste.UnitTest1.Bad()&#xD;
+[xUnit.net 00:00:01.54]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:01.54]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:01.56]   Finished:    ProjetoTeste (ID = '845ee0f9b6fdf6b7f7a94023164dbf57a042cb81eb092e930f61c7aff80c1dec')&#xD;
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="JESSICA" outcome="Error" timestamp="2025-11-06T11:56:20.2664862-03:00">
+        <Text>[xUnit.net 00:00:01.53]     ProjetoTeste.UnitTest1.Bad [FAIL]</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>
